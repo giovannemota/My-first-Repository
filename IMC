@@ -1,0 +1,18 @@
+peso = int(input("Peso: "))
+altura =  float(input("Altura: "))
+
+IMC = peso / (altura*altura)
+
+if IMC <= float("18.5"):
+    classificação = "Abaixo do peso"
+elif IMC <= float("24.9"):
+    classificação = "peso normal"
+elif IMC <= float("29.0"):
+    classificação = "Sobre peso" 
+else:
+    classificação = "Obesidade"
+
+print(" ")
+
+print("Seu IMC é " + str(IMC) )
+print("Classificação: " + classificação  )
